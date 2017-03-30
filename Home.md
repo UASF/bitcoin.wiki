@@ -1,1 +1,1 @@
-See [UASF/BIP-148 FAQ](https://github.com/uasfdiscussion/general/blob/faq/FAQ.md) for more information on BIP148.
+See [UASF/BIP-148 FAQ](http://www.uasf.co/faq/) for more information on BIP148.
